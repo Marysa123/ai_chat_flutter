@@ -101,7 +101,7 @@ AIChatFlutter — это мультиплатформенное приложен
 
 1. Клонируйте репозиторий:
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/Marysa123/ai_chat_flutter>
 ````
 
 2. Создайте файл `.env` на основе `.env.example`
@@ -118,7 +118,3 @@ git clone <your-repo-url>
 * `BASE_URL` — URL API (`https://openrouter.ai/api/v1` или `https://api.vsetgpt.ru/v1`)
 * `MAX_TOKENS` — Максимальное количество токенов для ответа
 * `TEMPERATURE` — Температура генерации (0.0 - 1.0)
-
-
-Хочешь, чтобы я это сделал?
-```
